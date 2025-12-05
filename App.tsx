@@ -31,7 +31,7 @@ function App() {
 
 function AppContent() {
   const safeAreaInsets = useSafeAreaInsets();
-  console.log;
+  console.log('Safe Area Insets:', safeAreaInsets);
   return (
     <View style={styles.container}>
       <NewAppScreen
